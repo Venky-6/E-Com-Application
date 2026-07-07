@@ -179,13 +179,12 @@ Contributions are welcome. Feel free to fork the repository and submit pull requ
 
 # 👨‍💻 Author
 
-## K Venu Gopal
+## Konada Venkata Ramana
 
-GitHub: [https://github.com/kvenugopal01](https://github.com/kvenugopal01)
+GitHub: [https://github.com/Venky-6]
 
 ---
-LinkedIn :https://www.linkedin.com/in/kommanaboyina-venu-gopal-520a95339/
-
+LinkedIn :www.linkedin.com/in/venky0072
 ---
 
 # ⭐ Support
